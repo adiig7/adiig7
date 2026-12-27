@@ -1,4 +1,4 @@
-Senior Software Engineer on the platform team at [Pratilipi](https://www.pratilipi.com). I lead frontend, and work on event streaming, notifications and infrastructure.
+Senior Software Engineer on the platform team at [Pratilipi](https://www.pratilipi.com). I work on event streaming, notifications and infrastructure.
 
 I write Node.js and Go.
 
